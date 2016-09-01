@@ -12,4 +12,5 @@ This section will be migrated in from the project's readme.md document.
 
 ## Help & Resources
 
-* [Frequently Asked Questions]
+* [[Frequently Asked Questions]]
+* [[Known Issues]]
