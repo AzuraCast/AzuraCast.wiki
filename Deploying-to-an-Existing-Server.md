@@ -17,7 +17,7 @@ chmod a+x install.sh
 
 ### Updating
 
-AzuraCast also includes a handy updater script that pulls down the latest copy of the codebase from Git, flushes the site caches and makes any necessary database updates. You should also run this script as the `root` user.
+AzuraCast also includes a handy updater script that pulls down the latest copy of the codebase from Git, flushes the site caches and makes any necessary database updates. This script should be run as a user with `sudo` permissions (not necessarily the root user).
 
 ```bash
 cd /var/azuracast/www
