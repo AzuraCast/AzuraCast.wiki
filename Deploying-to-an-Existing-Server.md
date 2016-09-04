@@ -14,3 +14,14 @@ git clone https://github.com/SlvrEagle23/AzuraCast.git .
 chmod a+x install.sh
 ./install.sh
 ```
+
+### Updating
+
+AzuraCast also includes a handy updater script that pulls down the latest copy of the codebase from Git, flushes the site caches and makes any necessary database updates. You should also run this script as the `root` user.
+
+```bash
+cd /var/azuracast/www
+
+chmod a+x update.sh
+./update.sh
+```
