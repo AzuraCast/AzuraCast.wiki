@@ -15,6 +15,8 @@ chmod a+x install.sh
 ./install.sh
 ```
 
+**Note for Ubuntu 14.04:** Ansible might fail after installing the latest version of Python. This is normal; just rerun `./install.sh` again to continue.
+
 ### Updating
 
 AzuraCast also includes a handy updater script that pulls down the latest copy of the codebase from Git, flushes the site caches and makes any necessary database updates. This script should be run as a user with `sudo` permissions (not necessarily the root user).
