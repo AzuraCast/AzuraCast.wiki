@@ -24,14 +24,6 @@ The web application's code is powered by the following frameworks:
 
 Want to see AzuraCast in action? Visit the [[Screenshots]] page.
 
-## Developing with AzuraCast
-
-This section will be migrated in from the project's readme.md document.
-
-## Deploying AzuraCast to a Server
-
-This section will be migrated in from the project's readme.md document.
-
 ## Help & Resources
 
 * [[Frequently Asked Questions]]
