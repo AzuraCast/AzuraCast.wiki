@@ -1,4 +1,4 @@
-Availability of streaming software depends on your choice of "radio frontend", i.e. IceCast or ShoutCast. Since the technologies behind both are slightly different, some software will only support one or the other. This wiki page is intended as a helpful guide for the most common types of broadcasting software and how they can be used to manually broadcast music to AzuraCast.
+In order to help ensure a uniform streaming experience across multiple broadcasting technologies, AzuraCast harnesses LiquidSoap (the AutoDJ software)'s built in DJ support system. Accounts for streamers/DJs can be added directly inside the AzuraCast web panel, and the streamers will immediately have access to send a live broadcast as soon as they are added.
 
 # BUTT (Broadcast Using This Tool)
 
