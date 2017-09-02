@@ -1,5 +1,0 @@
-## Installing icecast-kh on AzuraCast
-
-By default, AzuraCast installs the standard build of IceCast 2.4 available via the Ubuntu core repositories (and PPAs where necessary). This allows us to easily support a broader set of hardware and architecture targets without needing to set up a specific build process for each combination of OS level and architecture.
-
-An alternate build of IceCast created by Karl Heyes, [icecast-kh](https://karlheyes.github.io/), contains some improvements that some stations may find very useful (or necessary) in their day-to-day operation. Because it requires manual compilation and isn't available as prebuilt binaries, it is unsupported officially by AzuraCast, though stations have reported that it is possible to replace the installed IceCast binaries with their icecast-kh replacements.
