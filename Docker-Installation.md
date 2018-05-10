@@ -2,6 +2,8 @@ We strongly recommend installing and using AzuraCast via Docker. All of the nece
 
 You can use the AzuraCast Docker utility script to check for (and install, if necessary) the latest version of Docker and Docker Compose, then pull the necessary files and get your instance running.
 
+If you're on a Linux server, you will need `sudo` and `curl` installed, if they aren't already, before running the installer scripts.
+
 ```bash
 curl -L https://raw.githubusercontent.com/AzuraCast/AzuraCast/master/docker.sh > docker.sh
 chmod a+x docker.sh
