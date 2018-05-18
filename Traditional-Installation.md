@@ -3,6 +3,7 @@ The traditional installation is an advanced option available for those who want 
 Currently, the following operating systems are supported:
 
 - Ubuntu 16.04 "Xenial" LTS
+- Ubuntu 18.04 "Bionic" LTS
 
 ***
 
