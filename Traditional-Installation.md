@@ -13,21 +13,19 @@ AzuraCast is optimized for speed and performance, and can run on very inexpensiv
 
 Since AzuraCast installs its own radio tools, databases and web servers, you should always install AzuraCast on a "clean" server instance with no other web or radio software installed previously.
 
-Execute these commands **as the root user** to set up your AzuraCast server:
+Execute these commands **as a user with sudo permissions (or root)** to set up your AzuraCast server:
 
 ```bash
-apt-get update
-apt-get install -q -y git
+sudo apt-get update
+sudo apt-get install -q -y git
 
-mkdir -p /var/azuracast/www
+sudo mkdir -p /var/azuracast/www
 cd /var/azuracast/www
-git clone https://github.com/AzuraCast/AzuraCast.git .
+sudo git clone https://github.com/AzuraCast/AzuraCast.git .
 
-chmod a+x install.sh
+sudo chmod a+x install.sh
 ./install.sh
 ```
-
-If you cannot directly log in as the root account on your server, try running `sudo su` before running the commands above.
 
 The installation process will take between 5 and 15 minutes, depending on your Internet connection. If you encounter an error, let us know in the [Issues section](https://github.com/AzuraCast/AzuraCast/issues).
 
