@@ -24,4 +24,10 @@ radio = rotate(weights=[1,1,5], [playlist_commercials, playlist_bumpers, radio])
 
 The variable `radio` is already defined in the Liquidsoap configuration, and represents the entire composed radio stream as it will broadcast out to listeners. The playlist names were defined using the rules described above. The `rotate` function is internal to Liquidsoap and follows a specific pattern of playback order, which is exactly what we want in this case.
 
+**Note:** By default, playlists are considered "fallible" in Liquidsoap terminology; that is, they can contain invalid files or otherwise aren't guaranteed to supply reliable output. More information about fallible sources is available on the [Liquidsoap documentation](http://liquidsoap.info/doc-dev/quick_start.html). Liquidsoap always requires an "infallible" source of audio to fall back to if the fallible sources don't produce a valid output. In the example above, the infallible source is the existing `radio` variable, but if you are completely overriding the output signal, you should make sure to have at least one "safe" playlist; that is, one playlist wrapped with the `mksafe` function, like:
+
+```
+radio = rotate(weights=[1,1,5], [mksafe(playlist_jingles), playlist_commercials, playlist_music])
+```
+
 Liquidsoap is itself a very powerful piece of software, and has a robust [API](http://savonet.sourceforge.net/doc-svn/reference.html) that you can use when adding your own advanced configuration options. Feel free to experiment with advanced configuration options on a test instance of AzuraCast, because if something doesn't work quite right, you can always just remove the customization, restart the station and be back up and running.
