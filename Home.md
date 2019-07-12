@@ -2,4 +2,4 @@ AzuraCast is a turnkey radio broadcast and station management tool, complete wit
 
 This wiki is intended to store supplementary data that doesn't belong anywhere else in the project's documentation.
 
-Most of the content that was previously available via this wiki is now available via [the project's homepage](https://azuracast.com/about.html).
+Most of the content that was previously available via this wiki is now available via [the project's homepage](https://www.azuracast.com/about/).
